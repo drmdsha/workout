@@ -1,17 +1,12 @@
 # app.py
 # Simple user registration/login system (insecure by default)
 import hashlib
-import re
+
 users = {}
 
 def register():
     print("=== Register ===")
-    
     username = input("Enter username: ")
-    if not re.match(r'^[a-zA-Z0-9]{3,20}$', username):
-        print("Invalid username")
-        exit()
-
     password = input("Enter password: ")
 
     # Vulnerable: storing plaintext password
@@ -44,9 +39,4 @@ def main():
             print("Invalid option")
 
 if __name__ == "__main__":
-        try:
-            # vulnerable code
-            main()
-        except Exception:
-             print(f"Error occurred: {e}")
-
+    main()

@@ -1,1 +1,4 @@
 # Basic dependencies (Python standard library)
+# requirements.txt
+hashlib
+re
